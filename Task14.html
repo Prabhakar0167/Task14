@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Case Studies</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 40px;
+        background: #f5f6fa;
+    }
+
+    h1 {
+        font-size: 36px;
+        margin-bottom: 10px;
+    }
+
+    p {
+        color: #555;
+        margin-bottom: 30px;
+    }
+
+    .container {
+        max-width: 1100px;
+        margin: auto;
+    }
+
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .card {
+        position: relative;
+        border-radius: 12px;
+        overflow: hidden;
+        height: 220px;
+        cursor: pointer;
+        display: grid;
+    }
+
+    .card img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .overlay {
+        position: absolute;
+        bottom: 0;
+        width: 100%;
+        height: 100%;
+        color: white;
+    }
+    .card:hover {
+        transform: scale(1.02);
+        transition: 0.3s;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Case studies</h1>
+    <p>We help companies anticipate and act with insight and speed.</p>
+
+    <div class="grid">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1551434678-e076c223a692" alt="image1">
+            <div class="overlay">
+                <h3>HEALTHCARE</h3>
+                <h2>Blue Cross NC modernizes Medicare operations</h2>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d" alt="image2">
+            <div class="overlay">
+              <h3>BANKING</h3>
+                <h2>Storebrand Bank embraces automation</h2>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2NXa7b6ivqaqAC-nqCq5DkrhDWewnH1XzUA&s" alt="image3">
+            <div class="overlay">
+                 <h3>CONSUMER GOODS</h3>
+            <h2>Mead Johnson Nutrition delivers global ERP transformation</h2>
+            </div>
+        </div>
+            <div class="card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBjhWDNqlw-izTf2kSgfKfHqYPqgVmZMAJPw&s" alt="image4">
+                <div class="overlay">
+            <h3>CASE STUDIES</h3>
+            <h2>Discover more about our work</h2>
+                </div>
+            </div>
+            
+
+</div>
+
+</body>
+</html>
